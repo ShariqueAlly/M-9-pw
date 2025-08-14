@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* align-items: center; */
+    /* margin: 1rem; */
+    padding: 0 2rem 1rem 0;
+
+}
+.leftPart{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.parentMenu{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 100px;
+}
+.logo-png img{
+ width: 170px;
+ height: 85px;
+}
+.menu-png img{
+    height: 85px;
+    width: 300px;
+}
+
+.subButton img{
+    width: 500px;
+    height: 40px;
+}
+.searchtrainbox img{
+    width: 600px;
+    height: 100px;
+}
+.searchtrainboxButton img{
+    width: 500px;
+    height: 70px;
+}
+.image-trains img{
+    height: 100%;
+    width: 600px;
+}
